@@ -1,0 +1,10 @@
+{% extends "restaurant/base.html" %}
+{% block title %}Order Success{% endblock %}
+{% block content %}
+<div class="alert alert-success">
+  <h4>🎉 Order Placed Successfully!</h4>
+  <p>Order ID: {{ order.id }}</p>
+  <p>Total Paid: ₹{{ order.total_amount }}</p>
+</div>
+<a href="{% url 'restaurant:menu_list' %}" class="btn btn-secondary">Back to Menu</a>
+{% endblock %}
